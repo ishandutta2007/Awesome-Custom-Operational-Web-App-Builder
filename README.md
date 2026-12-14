@@ -59,69 +59,69 @@ The global **low-code & custom operational web app builder market** is estimated
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform for powering complex background approvals, webhooks, AI agents, and long-running operational workflows behind internal UIs.
 
-- **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Postgres backend platform complete with a built-in table editor, SQL studio, authentication, storage, and edge functions.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that transforms any MySQL, PostgreSQL, SQL Server, or SQLite database into a smart, collaborative spreadsheet and operational workflow portal.
 
-- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Popular open-source Python framework turning data scripts and operational queries into interactive, shareable web apps in minutes without HTML, CSS, or JavaScript.
 
-- **[Gradio](https://github.com/gradio-app/gradio)** [![GitHub stars](https://img.shields.io/github/stars/gradio-app/gradio?style=social&color=white)](https://github.com/gradio-app/gradio/stargazers)  
+- **[Gradio](https://github.com/gradio-app/gradio)** [![GitHub_Stars](https://img.shields.io/github/stars/gradio-app/gradio?style=social&color=white)](https://github.com/gradio-app/gradio/stargazers)  
   Open-source Python library for rapidly building web interfaces and human-in-the-loop review portals around machine learning models, APIs, and operational pipelines.
 
-- **[ToolJet](https://github.com/ToolJet/ToolJet)** [![GitHub stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
+- **[ToolJet](https://github.com/ToolJet/ToolJet)** [![GitHub_Stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
   Extensible open-source low-code platform for building and deploying custom internal tools, featuring a visual canvas, built-in PostgreSQL database, and plugin SDK.
 
-- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Flagship open-source low-code framework to build, deploy, and maintain internal apps, admin panels, and dashboards with JavaScript bindings, Git sync, and 25+ native database/API integrations.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Real-time API and customizable no-code data studio that wraps any SQL database with instant REST/GraphQL endpoints, role-based permissions, and operational admin dashboards.
 
-- **[Reflex](https://github.com/reflex-dev/reflex)** [![GitHub stars](https://img.shields.io/github/stars/reflex-dev/reflex?style=social&color=white)](https://github.com/reflex-dev/reflex/stargazers)  
+- **[Reflex](https://github.com/reflex-dev/reflex)** [![GitHub_Stars](https://img.shields.io/github/stars/reflex-dev/reflex?style=social&color=white)](https://github.com/reflex-dev/reflex/stargazers)  
   Full-stack open-source framework for building performant, reactive operational web applications entirely in pure Python—compiling down to a Next.js/React frontend and FastAPI backend.
 
-- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   All-in-one open-source low-code platform designed for creating internal business apps, approval forms, and CRUD portals atop PostgreSQL, MySQL, MSSQL, REST, and built-in tables.
 
-- **[React-Admin (Marmelab)](https://github.com/marmelab/react-admin)** [![GitHub stars](https://img.shields.io/github/stars/marmelab/react-admin?style=social&color=white)](https://github.com/marmelab/react-admin/stargazers)  
+- **[React-Admin (Marmelab)](https://github.com/marmelab/react-admin)** [![GitHub_Stars](https://img.shields.io/github/stars/marmelab/react-admin?style=social&color=white)](https://github.com/marmelab/react-admin/stargazers)  
   Battle-tested open-source frontend framework for building B2B admin panels and operational back-offices atop REST, GraphQL, or custom data providers.
 
-- **[Plotly Dash](https://github.com/plotly/dash)** [![GitHub stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
+- **[Plotly Dash](https://github.com/plotly/dash)** [![GitHub_Stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
   Open-source Python framework for building analytical and operational web applications with interactive React-powered visualizations and callbacks.
 
-- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Open-source developer platform and workflow engine (strong open-source alternative to Airplane/Retool Workflows) turning Python, TypeScript, Go, Bash, and SQL scripts into auto-generated UIs and scheduled jobs.
 
-- **[NiceGUI](https://github.com/zauberzeug/nicegui)** [![GitHub stars](https://img.shields.io/github/stars/zauberzeug/nicegui?style=social&color=white)](https://github.com/zauberzeug/nicegui/stargazers)  
+- **[NiceGUI](https://github.com/zauberzeug/nicegui)** [![GitHub_Stars](https://img.shields.io/github/stars/zauberzeug/nicegui?style=social&color=white)](https://github.com/zauberzeug/nicegui/stargazers)  
   Easy-to-use Python-based UI framework built on FastAPI and Quasar/Vue, widely used for internal engineering dashboards, robotics control panels, and operational tools.
 
-- **[Amplication](https://github.com/amplication/amplication)** [![GitHub stars](https://img.shields.io/github/stars/amplication/amplication?style=social&color=white)](https://github.com/amplication/amplication/stargazers)  
+- **[Amplication](https://github.com/amplication/amplication)** [![GitHub_Stars](https://img.shields.io/github/stars/amplication/amplication?style=social&color=white)](https://github.com/amplication/amplication/stargazers)  
   Open-source development tool that automatically generates production-ready Node.js/NestJS backends, GraphQL/REST APIs, and React admin UIs from data models.
 
-- **[ILLA Builder](https://github.com/illacloud/illa-builder)** [![GitHub stars](https://img.shields.io/github/stars/illacloud/illa-builder?style=social&color=white)](https://github.com/illacloud/illa-builder/stargazers)  
+- **[ILLA Builder](https://github.com/illacloud/illa-builder)** [![GitHub_Stars](https://img.shields.io/github/stars/illacloud/illa-builder?style=social&color=white)](https://github.com/illacloud/illa-builder/stargazers)  
   Fast, open-source low-code internal tool builder written in React and Go featuring real-time collaborative editing, AI SQL generation, and multi-database connectors.
 
-- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Relational spreadsheet-database operational dashboard builder with Python formulas, custom widgets, and granular row-level access rules.
 
-- **[Frappe Framework](https://github.com/frappe/frappe)** [![GitHub stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
+- **[Frappe Framework](https://github.com/frappe/frappe)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
   Full-stack, metadata-driven open-source web framework in Python and JS (powering ERPNext) for rapidly building business applications, forms, and admin consoles.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-first business intelligence and operational reporting framework that turns SQL queries and Markdown into fast, version-controlled data web apps.
 
-- **[Lowdefy](https://github.com/lowdefy/lowdefy)** [![GitHub stars](https://img.shields.io/github/stars/lowdefy/lowdefy?style=social&color=white)](https://github.com/lowdefy/lowdefy/stargazers)  
+- **[Lowdefy](https://github.com/lowdefy/lowdefy)** [![GitHub_Stars](https://img.shields.io/github/stars/lowdefy/lowdefy?style=social&color=white)](https://github.com/lowdefy/lowdefy/stargazers)  
   Config-driven open-source low-code framework allowing developers to build full-stack internal web apps, admin panels, and workflows using clean, Git-versioned YAML/JSON files.
 
-- **[Saltcorn](https://github.com/saltcorn/saltcorn)** [![GitHub stars](https://img.shields.io/github/stars/saltcorn/saltcorn?style=social&color=white)](https://github.com/saltcorn/saltcorn/stargazers)  
+- **[Saltcorn](https://github.com/saltcorn/saltcorn)** [![GitHub_Stars](https://img.shields.io/github/stars/saltcorn/saltcorn?style=social&color=white)](https://github.com/saltcorn/saltcorn/stargazers)  
   Extensible open-source no-code database application builder featuring drag-and-drop view builders, relational tables, user roles, and plugin modules.
 
 **Recommended Sovereign Stack**: Combine **Appsmith / ToolJet / Budibase** (visual internal UIs), **Windmill** (script-to-UI & scheduled operational jobs), **Directus / Supabase** (database API & auth layer), and **n8n** (workflow automation) for a complete self-hosted Custom Operational Web App Builder stack.
