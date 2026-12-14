@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Retool](https://retool.com)**  
-
-  Leading developer-first internal tool builder combining a rich drag-and-drop React component library, JavaScript transformers, 70+ native database/API connectors, and Git-backed version control.
-
-
-
-- **[Palantir Slate](https://palantir.com)**  
-
-  Custom operational web application builder inside Palantir Foundry enabling engineers to build interactive HTML/CSS/JS frontends, complex queries, and ontology-backed workflows.
-
-
-
-- **[Superblocks](https://superblocks.com)**  
-
-  Programmable enterprise internal app, workflow, and scheduled-job platform supporting React UI components, Python/Node.js backend steps, and on-premise agent execution.
-
-
-
-- **[Appsmith Cloud](https://appsmith.com)**  
-
-  Managed cloud edition of the popular open-source low-code framework for rapidly building admin panels, support dashboards, and database CRUD apps with JavaScript bindings.
-
-
-
-- **[ToolJet Cloud](https://tooljet.com)**  
-
-  Hosted low-code platform featuring a visual app builder, built-in ToolJet Database, multiplayer editing, and enterprise SSO/RBAC governance.
-
-
-
-- **[Budibase Cloud](https://budibase.com)**  
-
-  Managed workflow and internal app platform uniting an internal database, external SQL/REST connectors, drag-and-drop UI screens, and multi-step automations.
-
-
-
-- **[DronaHQ](https://dronahq.com)**  
-
-  Enterprise low-code internal tool and customer portal builder offering 150+ pre-built UI controls, granular permissions, and white-label mobile/web deployment.
-
-
-
-- **[UI Bakery](https://uibakery.io)**  
-
-  Low-code internal tool and admin panel builder converting SQL queries and REST/GraphQL endpoints into responsive operational dashboards with custom JavaScript actions.
-
-
-
-- **[Internal (Acquired by HubSpot)](https://hubspot.com)**  
-
-  No-code/low-code internal tool builder pioneer designed to generate instant database admin consoles and customer support tools without custom frontend boilerplate.
-
-
-
-- **[Airplane (Acquired by Airtable)](https://airtable.com)**  
-
-  Developer-centric internal engineering platform known for turning Python/TypeScript scripts and SQL queries into scheduled tasks and custom operational UIs.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Slate](https://palantir.com)** | Custom operational web application builder inside Palantir Foundry enabling engineers to build interactive HTML/CSS/JS frontends, complex queries, and ontology-backed workflows. | ~$250,050–$500,000/yr (commercial enterprise contracts) | Free Developer Tier (AIP/Foundry): hard-coded storage & compute caps, no overage charges | ~$390B–$435B market cap (~$5.2B–$7.2B TTM revenue) |
+| **[Internal (Acquired by HubSpot)](https://hubspot.com)** | No-code/low-code internal tool builder pioneer designed to generate instant database admin consoles and customer support tools without custom frontend boilerplate. | $20/mo per seat (HubSpot Starter Customer Platform; $7–$10/mo promo) | Free forever: up to 2 users, 1,000 contacts, 2,000 email sends/mo, 1 automated action | ~$8.1B–$8.5B market cap (~$3.13B–$3.58B TTM revenue) |
+| **[Retool](https://retool.com)** | Leading developer-first internal tool builder combining a rich drag-and-drop React component library, JavaScript transformers, 70+ native database/API connectors, and Git-backed version control. | $10–$12/mo per builder + $5/mo per end-user (Team) | Free forever: up to 5 users, 500 workflow runs/mo, 5 GB DB & file storage, ~250 AI credits/mo | ~$3.2B valuation (~$100M–$120M+ ARR) |
+| **[Airplane (Acquired by Airtable)](https://airtable.com)** | Developer-centric internal engineering platform known for turning Python/TypeScript scripts and SQL queries into scheduled tasks and custom operational UIs. | $20/user/mo billed annually ($24/mo monthly, Airtable Team) | Free forever: up to 5 editors, 1,000 records/base, 1 GB storage, 100 automation runs/mo, 1,000 API calls/mo | ~$1.285B EV / ~$2.25B equity (~$480M ARR) |
+| **[Superblocks](https://superblocks.com)** | Programmable enterprise internal app, workflow, and scheduled-job platform supporting React UI components, Python/Node.js backend steps, and on-premise agent execution. | $100–$125/mo (Teams: up to 15 builders, unlimited end-users, 1 hosted app) | 14-day free trial (no permanent free production tier) | ~$360M+ valuation (~$9M+ ARR) |
+| **[Appsmith Cloud](https://appsmith.com)** | Managed cloud edition of the popular open-source low-code framework for rapidly building admin panels, support dashboards, and database CRUD apps with JavaScript bindings. | $15/user/mo (Business, up to 99 users) | Free forever: up to 5 users, 5 workspaces, 3 Git repos, Google SSO | ~$164M Series B valuation (~$20M–$27M ARR) |
+| **[DronaHQ](https://dronahq.com)** | Enterprise low-code internal tool and customer portal builder offering 150+ pre-built UI controls, granular permissions, and white-label mobile/web deployment. | ~$140/mo (flat team tier with unlimited end-users) | 30-day free trial of Business plan (free forever tier discontinued) | ~$9M–$10.6M ARR ($1M angel funding) |
+| **[ToolJet Cloud](https://tooljet.com)** | Hosted low-code platform featuring a visual app builder, built-in ToolJet Database, multiplayer editing, and enterprise SSO/RBAC governance. | ~$79/builder/mo (Pro) | Free forever: up to 2 builders, 50 end-users, 2–10 apps, 100 AI credits/mo | ~$8.5M ARR ($6M–$10M+ funding) |
+| **[Budibase Cloud](https://budibase.com)** | Managed workflow and internal app platform uniting an internal database, external SQL/REST connectors, drag-and-drop UI screens, and multi-step automations. | $19–$23/mo billed annually (Pro, solo builder) | 14-day free trial on Cloud (self-hosted open-source has unlimited apps/users) | ~$1.8M–$2M ARR ($9.25M–$9.9M funding) |
+| **[UI Bakery](https://uibakery.io)** | Low-code internal tool and admin panel builder converting SQL queries and REST/GraphQL endpoints into responsive operational dashboards with custom JavaScript actions. | $20/developer/mo billed annually ($25/mo monthly, Builder) | Free forever: unlimited apps & public users, ~1,000 automation runs/mo, trial AI credits | ~$1.5M–$2M ARR (bootstrapped) |
 
 
 
