@@ -1,46 +1,46 @@
-# Awesome-Custom-Operational-Web-App-Builder
+![Awesome Custom Operational Web App Builder](assets/banner.svg)
 
-## Top Custom Operational Web App Builder Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Custom-Operational-Web-App-Builder/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Custom-Operational-Web-App-Builder/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Custom-Operational-Web-App-Builder?style=flat-square" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Custom Operational Web App Builder
 
+**Curated List of Top Internal Tool Builders, Low-Code Admin Panels, Database CRUD Frontends, Operational Workflows & Self-Hosted Web App Platforms**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Last updated: December 2026*
 
-*Focused on Internal Tool Builders, Low-Code Admin Panels, Database CRUD Frontends, Operational Workflows & Self-Hosted Web Apps*  
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Custom Operational Web App Builders**. These tools accelerate building internal admin panels, customer support consoles, inventory and operations dashboards, approval portals, and data-driven web applications by connecting SQL/NoSQL databases, REST/GraphQL APIs, and cloud storage directly to drag-and-drop UI components and JavaScript/Python logic.
 
-**Last updated: December 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Custom Operational Web App Builders**. These tools accelerate the creation of internal admin panels, customer support consoles, inventory and operations dashboards, approval portals, and data-driven web applications by connecting SQL/NoSQL databases, REST/GraphQL APIs, and cloud storage directly to drag-and-drop UI components and JavaScript/Python logic.
-
-
-
-**Examples** include Palantir Slate, Retool, Appsmith, ToolJet, Internal (acquired by HubSpot), Superblocks, Airplane (acquired by Airtable), DronaHQ, Budibase, and UI Bakery (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted internal tool builders (`Appsmith`, `ToolJet`, `Budibase`, `ILLA Builder`, `Lowdefy`, `Refine`), no-code database UIs (`NocoDB`, `Baserow`, `Directus`), code-first Python/TypeScript operational app frameworks (`Streamlit`, `Gradio`, `Reflex`, `NiceGUI`), and backend-as-a-service admin consoles (`PocketBase`, `Supabase`) — ideal for platform engineers, ops teams, and full-stack developers building sovereign operational apps.
-
-
+Whether you are looking for a **Retool alternative**, a **self-hosted internal tool builder**, a **no-code database UI**, or a **Python/React operational app framework**, this curated directory helps platform engineers, ops teams, and full-stack developers choose the right stack.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [Star History](#star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **low-code & custom operational web app builder market** is estimated at **$30B–$45B+** (within the broader ~$180B+ enterprise application platform and internal tooling ecosystem), growing at ~20%+ CAGR as AI-assisted app generation and workflow automation accelerate adoption. The sector is **moderately fragmented**—no single winner-take-all monopoly exists—with clear segmentation between enterprise data-ontology giants (Palantir), developer-first SaaS leaders (Retool, Superblocks), CRM/database incumbents (HubSpot, Airtable), and a thriving open-source self-hosted ecosystem (Appsmith, ToolJet, Budibase, Directus, NocoDB).
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,160 +55,106 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Budibase Cloud](https://budibase.com)** | Managed workflow and internal app platform uniting an internal database, external SQL/REST connectors, drag-and-drop UI screens, and multi-step automations. | $19–$23/mo billed annually (Pro, solo builder) | 14-day free trial on Cloud (self-hosted open-source has unlimited apps/users) | ~$1.8M–$2M ARR ($9.25M–$9.9M funding) |
 | **[UI Bakery](https://uibakery.io)** | Low-code internal tool and admin panel builder converting SQL queries and REST/GraphQL endpoints into responsive operational dashboards with custom JavaScript actions. | $20/developer/mo billed annually ($25/mo monthly, Builder) | Free forever: unlimited apps & public users, ~1,000 automation runs/mo, trial AI credits | ~$1.5M–$2M ARR (bootstrapped) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Fair-code workflow automation platform for powering complex background approvals, webhooks, AI agents, and long-running operational workflows behind internal UIs.
 
+- **[Supabase](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+  Open-source Postgres backend platform complete with a built-in table editor, SQL studio, authentication, storage, and edge functions.
 
-- **[Appsmith](https://github.com)**  
-
-  Flagship open-source low-code framework to build, deploy, and maintain internal apps, admin panels, and dashboards with JavaScript bindings, Git sync, and 25+ native database/API integrations.
-
-
-
-- **[ToolJet](https://github.com)**  
-
-  Extensible open-source low-code platform for building and deploying custom internal tools, featuring a visual canvas, built-in PostgreSQL database, and plugin SDK.
-
-
-
-- **[Budibase](https://github.com)**  
-
-  All-in-one open-source low-code platform designed for creating internal business apps, approval forms, and CRUD portals atop PostgreSQL, MySQL, MSSQL, REST, and built-in tables.
-
-
-
-- **[Refine](https://github.com)**  
-
-  Enterprise-grade open-source React meta-framework engineered specifically for building data-intensive CRUD applications, admin panels, B2B dashboards, and internal tools with Ant Design, MUI, or Shadcn UI.
-
-
-
-- **[ILLA Builder](https://github.com)**  
-
-  Fast, open-source low-code internal tool builder written in React and Go featuring real-time collaborative editing, AI SQL generation, and multi-database connectors.
-
-
-
-- **[Directus](https://github.com)**  
-
-  Real-time API and customizable no-code data studio that wraps any SQL database with instant REST/GraphQL endpoints, role-based permissions, and operational admin dashboards.
-
-
-
-- **[NocoDB](https://github.com)**  
-
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that transforms any MySQL, PostgreSQL, SQL Server, or SQLite database into a smart, collaborative spreadsheet and operational workflow portal.
 
-
-
-- **[Baserow](https://github.com)**  
-
-  Self-hosted no-code database and application builder (`Application Builder` module) enabling non-technical operations teams to launch custom internal portals and forms.
-
-
-
-- **[Lowdefy](https://github.com)**  
-
-  Config-driven open-source low-code framework allowing developers to build full-stack internal web apps, admin panels, and workflows using clean, Git-versioned YAML/JSON files.
-
-
-
-- **[Streamlit](https://github.com)**  
-
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Popular open-source Python framework turning data scripts and operational queries into interactive, shareable web apps in minutes without HTML, CSS, or JavaScript.
 
-
-
-- **[Reflex](https://github.com)**  
-
-  Full-stack open-source framework for building performant, reactive operational web applications entirely in pure Python—compiling down to a Next.js/React frontend and FastAPI backend.
-
-
-
-- **[NiceGUI](https://github.com)**  
-
-  Easy-to-use Python-based UI framework built on FastAPI and Quasar/Vue, widely used for internal engineering dashboards, robotics control panels, and operational tools.
-
-
-
-- **[Gradio](https://github.com)**  
-
+- **[Gradio](https://github.com/gradio-app/gradio)** [![GitHub stars](https://img.shields.io/github/stars/gradio-app/gradio?style=social&color=white)](https://github.com/gradio-app/gradio/stargazers)  
   Open-source Python library for rapidly building web interfaces and human-in-the-loop review portals around machine learning models, APIs, and operational pipelines.
 
+- **[ToolJet](https://github.com/ToolJet/ToolJet)** [![GitHub stars](https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white)](https://github.com/ToolJet/ToolJet/stargazers)  
+  Extensible open-source low-code platform for building and deploying custom internal tools, featuring a visual canvas, built-in PostgreSQL database, and plugin SDK.
 
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+  Flagship open-source low-code framework to build, deploy, and maintain internal apps, admin panels, and dashboards with JavaScript bindings, Git sync, and 25+ native database/API integrations.
 
-- **[React-Admin (Marmelab)](https://github.com)**  
+- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+  Real-time API and customizable no-code data studio that wraps any SQL database with instant REST/GraphQL endpoints, role-based permissions, and operational admin dashboards.
 
+- **[Reflex](https://github.com/reflex-dev/reflex)** [![GitHub stars](https://img.shields.io/github/stars/reflex-dev/reflex?style=social&color=white)](https://github.com/reflex-dev/reflex/stargazers)  
+  Full-stack open-source framework for building performant, reactive operational web applications entirely in pure Python—compiling down to a Next.js/React frontend and FastAPI backend.
+
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+  All-in-one open-source low-code platform designed for creating internal business apps, approval forms, and CRUD portals atop PostgreSQL, MySQL, MSSQL, REST, and built-in tables.
+
+- **[React-Admin (Marmelab)](https://github.com/marmelab/react-admin)** [![GitHub stars](https://img.shields.io/github/stars/marmelab/react-admin?style=social&color=white)](https://github.com/marmelab/react-admin/stargazers)  
   Battle-tested open-source frontend framework for building B2B admin panels and operational back-offices atop REST, GraphQL, or custom data providers.
 
+- **[Plotly Dash](https://github.com/plotly/dash)** [![GitHub stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
+  Open-source Python framework for building analytical and operational web applications with interactive React-powered visualizations and callbacks.
 
-
-- **[PocketBase](https://github.com)**  
-
-  Single-file open-source Go backend featuring an embedded SQLite database, real-time subscriptions, authentication, file storage, and a built-in admin dashboard UI.
-
-
-
-- **[Windmill](https://github.com)**  
-
+- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Open-source developer platform and workflow engine (strong open-source alternative to Airplane/Retool Workflows) turning Python, TypeScript, Go, Bash, and SQL scripts into auto-generated UIs and scheduled jobs.
 
+- **[NiceGUI](https://github.com/zauberzeug/nicegui)** [![GitHub stars](https://img.shields.io/github/stars/zauberzeug/nicegui?style=social&color=white)](https://github.com/zauberzeug/nicegui/stargazers)  
+  Easy-to-use Python-based UI framework built on FastAPI and Quasar/Vue, widely used for internal engineering dashboards, robotics control panels, and operational tools.
 
-
-- **[Saltcorn](https://github.com)**  
-
-  Extensible open-source no-code database application builder featuring drag-and-drop view builders, relational tables, user roles, and plugin modules.
-
-
-
-- **[Amplication](https://github.com)**  
-
+- **[Amplication](https://github.com/amplication/amplication)** [![GitHub stars](https://img.shields.io/github/stars/amplication/amplication?style=social&color=white)](https://github.com/amplication/amplication/stargazers)  
   Open-source development tool that automatically generates production-ready Node.js/NestJS backends, GraphQL/REST APIs, and React admin UIs from data models.
 
+- **[ILLA Builder](https://github.com/illacloud/illa-builder)** [![GitHub stars](https://img.shields.io/github/stars/illacloud/illa-builder?style=social&color=white)](https://github.com/illacloud/illa-builder/stargazers)  
+  Fast, open-source low-code internal tool builder written in React and Go featuring real-time collaborative editing, AI SQL generation, and multi-database connectors.
 
+- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+  Relational spreadsheet-database operational dashboard builder with Python formulas, custom widgets, and granular row-level access rules.
 
-### Additional Strong Open-Source Options
+- **[Frappe Framework](https://github.com/frappe/frappe)** [![GitHub stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
+  Full-stack, metadata-driven open-source web framework in Python and JS (powering ERPNext) for rapidly building business applications, forms, and admin consoles.
 
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+  Code-first business intelligence and operational reporting framework that turns SQL queries and Markdown into fast, version-controlled data web apps.
 
+- **[Lowdefy](https://github.com/lowdefy/lowdefy)** [![GitHub stars](https://img.shields.io/github/stars/lowdefy/lowdefy?style=social&color=white)](https://github.com/lowdefy/lowdefy/stargazers)  
+  Config-driven open-source low-code framework allowing developers to build full-stack internal web apps, admin panels, and workflows using clean, Git-versioned YAML/JSON files.
 
-- **[Supabase](https://github.com)** for an open-source Postgres backend platform complete with a built-in table editor, SQL studio, auth, and edge functions.
+- **[Saltcorn](https://github.com/saltcorn/saltcorn)** [![GitHub stars](https://img.shields.io/github/stars/saltcorn/saltcorn?style=social&color=white)](https://github.com/saltcorn/saltcorn/stargazers)  
+  Extensible open-source no-code database application builder featuring drag-and-drop view builders, relational tables, user roles, and plugin modules.
 
-- **[n8n](https://github.com)** and **[Temporal](https://github.com)** for powering complex background approvals, webhooks, and long-running operational workflows behind internal UIs.
+**Recommended Sovereign Stack**: Combine **Appsmith / ToolJet / Budibase** (visual internal UIs), **Windmill** (script-to-UI & scheduled operational jobs), **Directus / Supabase** (database API & auth layer), and **n8n** (workflow automation) for a complete self-hosted Custom Operational Web App Builder stack.
 
-- **[Keycloak](https://github.com)** and **[Authentik](https://github.com)** for adding enterprise SSO (OIDC/SAML) and granular RBAC to self-hosted internal apps.
+---
 
-- **[Grist](https://github.com)** for relational spreadsheet-database operational dashboards with Python formulas and row-level access rules.
-
-- Many community **Shadcn UI + TanStack Table + tRPC** admin starter templates for code-first operational web applications.
-
-
-
-**Frameworks for building custom systems**: Combine **Appsmith / ToolJet / Budibase** (visual internal UIs), **Windmill** (script-to-UI & scheduled operational jobs), **Directus / Supabase** (database API & auth layer), and **Keycloak** (enterprise SSO & RBAC) for a sovereign Custom Operational Web App Builder stack.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+---
+
+## Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Custom-Operational-Web-App-Builder&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Custom-Operational-Web-App-Builder&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Custom Operational Web App Builder**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own stack
+- 📢 **Share** it with your engineering and operations teams
+
+☕ **Buy me a coffee / Sponsor my work:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
